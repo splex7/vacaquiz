@@ -1,0 +1,30 @@
+.typing-quiz-input-container {
+  padding: 1rem;
+}
+
+.typing-quiz-input {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.2rem;
+  text-align: center;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  transition: border-color 0.3s;
+}
+
+.typing-quiz-input.correct {
+  border-color: #28a745;
+  background-color: #e9f7ef;
+}
+
+.typing-quiz-input.incorrect {
+  border-color: #dc3545;
+  background-color: #fbe9e7;
+}
+
+.correct-answer-reveal {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 1.1rem;
+  color: #555;
+}
